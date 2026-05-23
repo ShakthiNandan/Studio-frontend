@@ -1,0 +1,89 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configurations and IDE settings for VS Code.
+# Learn more about this at https://code.visualstudio.com/docs/editor/codebasics#_customization
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication logging
+/objects/
+
+# Android related
+**/android/**/gradle-wrapper.jar
+.gradle/
+captures/
+externalNativeBuild/
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+local.properties
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/refs/
+
+# iOS/macOS related
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.perspectivev3
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets.zip
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.[mh]
+**/ios/Runner/config.json
+**/ios/Runner/Info.plist
+**/ios/Runner.xcworkspace/
+**/ios/Runner.xcodeproj/project.xcworkspace/
+**/ios/Runner.xcodeproj/xcuserdata/
+**/ios/Flutter/App.framework
+**/ios/Flutter/App.struct
+**/ios/Flutter/App.dSYM
+**/ios/Flutter/App.framework.dSYM
+**/ios/Flutter/App.dsym.zip
+**/ios/Flutter/App.zip
+**/ios/Flutter/App.framework.zip
+**/ios/Flutter/App.zip
+**/ios/Flutter/App.framework.zip
+**/ios/Flutter/App.dsym.zip
+
+# Generated plugin registrant
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows related
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/x64/
+
+# Linux related
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
